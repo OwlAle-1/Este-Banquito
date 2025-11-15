@@ -1,0 +1,86 @@
+.register-container {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(#0055a5, #0099cc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.register-card {
+  background-color: #ffffff;
+  width: 400px;
+  padding: 40px 35px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  background: linear-gradient(to bottom, #00a2ff 45%);
+  position: relative;
+}
+
+.register-header {
+  padding: 24px;
+  color: #ffffff;
+  
+}
+
+.register-header p {
+  color: white;
+}
+
+.register-header h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.register-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.register-body input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.register-body input:focus {
+  border-color: #314264;
+}
+
+.register-button {
+  background-color: #82b0ff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.register-button:hover {
+  opacity: 0.85;
+}
+
+.register-footer {
+  font-size: 0.85rem;
+  margin-top: 10px;
+}
+
+.register-footer a {
+  color: #355682;
+  text-decoration: none;
+}
+
+.register-footer a:hover {
+  text-decoration: underline;
+}

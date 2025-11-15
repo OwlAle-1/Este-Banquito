@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #DAD7CD;
+  color: #3A5A40;
+}
+
+
+.container {
+  width: min(1200px, 90%);
+  margin: 0 auto;
+}
+
+.btn {
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s, opacity 0.3s;
+}
+
+.btn-primary {
+    background-color: #588157;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;;
+}
+
+.btn-ghost {
+  background: #588157;
+  border: 1px solid #999;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+.btn-primary:hover{
+  opacity: 0.90;
+}
+
+.section-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.section-title.alt {
+  margin-top: 4rem;
+}
+
+.more {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.header {
+  position: fixed;
+  width: 100%;
+  background: #A3B18A;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+
+.header .logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  transform: translateX(600%); /* Ajuste fino para centrado perfecto */
+}
+
+.nav a {
+  margin: 0 1rem;
+  font-size: 0.95rem;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem 2rem;
+  background: #A3B18A;
+  border-radius: 30px;
+  padding-top: 80px;
+}
+
+.kicker {
+  font-size: 1.2rem;
+  color: #ffffff;
+  margin-bottom: 0.3rem;
+
+}
+
+.big {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.lead {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  max-width: 450px;
+}
+
+.hero-cta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.hero-cta a {
+  text-decoration: none;
+  color: white;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.card-3d {
+  width: 300px;
+  height: 200px;
+  perspective: 1000px;
+}
+
+.card-3d img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+.features {
+  padding: 3rem 2rem;
+  background: #A3B18A;
+  margin-top: 2rem;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.feature-card {
+  background: #344E41;
+  padding: 1.5rem;
+  border-radius: 8px;
+  transition: transform .5s ease;
+
+}
+
+.feature-card p {
+  color: #DAD7CD;
+}
+
+.feature-card h4 {
+  color: #DAD7CD;
+}
+
+.feature-card:hover {
+  transform: scale(1.1);
+  transition: 1s;
+
+
+}
+
+.feature-card h4 {
+  margin-bottom: 0.7rem;
+  font-weight: bold;
+}
+
+.feature-card p {
+  font-size: 0.95rem;
+  line-height: 1.4rem;
+}
+
+.thumb {
+  width: 100%;
+  height: 120px;
+  background: #eaeaea;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+
+.testimonials {
+  background: #A3B18A;
+  padding: 3rem 2rem;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+.test-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.test-card {
+  background: #DAD7CD;
+  transition: transform .5s ease;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.test-card p {
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.test-card footer strong {
+  display: block;
+  font-weight: bold;
+}
+
+.test-card footer span {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.test-card:hover {
+  transform: scale(1.1);
+  transition: 1s;
+
+
+}
+
+.footer {
+  background: #A3B18A;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+.footer-inner {
+  text-align: center;
+}
+
+.footer .logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.foot-nav {
+  margin-bottom: 1rem;
+}
+
+.foot-nav a {
+  margin: 0 0.7rem;
+  font-size: 0.9rem;
+
+}
+
+.foot-nav a:hover {
+  text-decoration: underline;
+}
+
+.footer small {
+  display: block;
+  font-size: 0.85rem;
+  color: #777;
+}
